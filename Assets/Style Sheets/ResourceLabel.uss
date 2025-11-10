@@ -1,0 +1,21 @@
+:root {
+}
+
+.resourceCounter {
+    -unity-font-definition: url("project://database/Assets/Fonts/Title/Yorkie-SemiBold.otf?fileID=12800000&guid=8eeb3ccac0fa1114eb77f48e2c62f917&type=3#Yorkie-SemiBold");
+    -unity-font-style: normal;
+    font-size: 300px;
+    -unity-text-outline-color: rgb(0, 0, 0);
+    color: rgb(0, 64, 214);
+}
+
+.resource {
+}
+
+.resourceFullCount {
+    font-size: 300px;
+    color: rgb(255, 255, 255);
+    -unity-font-definition: url("project://database/Assets/Fonts/Plain%20Text/Lato-Black.ttf?fileID=12800000&guid=33c36b78ea7cce545a44d0ee258c95d8&type=3#Lato-Black");
+    -unity-text-outline-width: 1px;
+    -unity-text-outline-color: rgb(0, 0, 0);
+}

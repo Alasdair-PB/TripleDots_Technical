@@ -1,0 +1,16 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:Template name="Settings" src="project://database/Assets/UITemplates/Settings.uxml?fileID=9197481963319205126&amp;guid=0d3f7ceccf0f4094c9277923c94bea1f&amp;type=3#Settings"/>
+    <Style src="project://database/Assets/Style%20Sheets/PopUpStyle.uss?fileID=7433441132597879392&amp;guid=1b6457bcbc8b8104ca2f15a15bc142ba&amp;type=3#PopUpStyle"/>
+    <Style src="project://database/Assets/Style%20Sheets/SelectableButtons.uss?fileID=7433441132597879392&amp;guid=e8c6612d93cef6345a4c78565646f2cf&amp;type=3#SelectableButtons"/>
+    <ui:VisualElement name="base-element" class="pop-up-default" style="flex-grow: 1; justify-content: center; align-items: center; align-self: auto; align-content: auto; -unity-material: none; transition-duration: 0.6s, 0.6s; transition-timing-function: ease-in-bounce, ease-out-bounce; transition-property: all, all;">
+        <ui:VisualElement name="pop-up-base" style="transition-duration: 0.5s, 0.5s; transition-timing-function: ease-in-sine, ease-out-sine; transition-delay: 0s, 0s; width: 70%; height: 60%; background-color: rgb(59, 65, 177); border-top-left-radius: 60px; border-top-right-radius: 60px; border-bottom-right-radius: 60px; border-bottom-left-radius: 60px;">
+            <ui:VisualElement name="header" style="flex-grow: 0; flex-direction: row; height: 15%; align-items: center; justify-content: center;">
+                <ui:Label text="Label" name="pop-up-title"/>
+                <ui:Button text="" name="exit" class="exit select-button" style="width: 10%; position: absolute; right: 5%; border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0; background-image: url(&quot;project://database/Assets/Art/CloseIcon.png?fileID=2800000&amp;guid=abad6dc5a2f2e724fbdf9d79f9fcc1af&amp;type=3#CloseIcon&quot;); -unity-background-scale-mode: scale-to-fit; background-color: rgba(188, 188, 188, 0); height: 100%;"/>
+            </ui:VisualElement>
+            <ui:VisualElement name="popup-canvas" style="flex-grow: 1; align-items: center; justify-content: flex-start;">
+                <ui:Instance template="Settings" name="Settings" style="flex-grow: 1; width: 100%;"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

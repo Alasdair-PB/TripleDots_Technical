@@ -1,0 +1,105 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: UI_Labels_en
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 6a82d72fe3447264a971b06a7521d0e2, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 233687109632
+    m_Localized: Full
+    m_Metadata:
+      m_Items: []
+  - m_Id: 330617475072
+    m_Localized: Empty
+    m_Metadata:
+      m_Items: []
+  - m_Id: 350410395648
+    m_Localized: Home
+    m_Metadata:
+      m_Items: []
+  - m_Id: 438583054336
+    m_Localized: Market
+    m_Metadata:
+      m_Items: []
+  - m_Id: 454957617152
+    m_Localized: Library
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3353137795072
+    m_Localized: Music
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3473275244544
+    m_Localized: Language
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3435346153472
+    m_Localized: Notifications
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3381931692032
+    m_Localized: Vibration
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3291577995264
+    m_Localized: Settings
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3318153105408
+    m_Localized: Sound
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3616292622336
+    m_Localized: Support
+    m_Metadata:
+      m_Items: []
+  - m_Id: 449479682969600
+    m_Localized: Health
+    m_Metadata:
+      m_Items: []
+  - m_Id: 449499970818048
+    m_Localized: Stars
+    m_Metadata:
+      m_Items: []
+  - m_Id: 449517662392320
+    m_Localized: Coins
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1478781983674368
+    m_Localized: Privacy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1478782705094656
+    m_Localized: Ver. 1.0.0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1478783380377600
+    m_Localized: T&C
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1478779655835648
+    m_Localized: 'Level
+
+      Complete!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1622123165929472
+    m_Localized: Locked
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

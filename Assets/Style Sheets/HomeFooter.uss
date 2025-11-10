@@ -1,0 +1,78 @@
+:root {
+}
+
+.default-footer {
+    flex-grow: 0;
+    translate: 0 100px;
+    flex-direction: column;
+    bottom: 0%;
+    height: 100%;
+    background-color: rgba(162, 162, 162, 0);
+}
+
+.entry-footer {
+    scale: 1 1;
+    translate: 0 0;
+}
+
+#curve {
+    width: 100%;
+    height: 100%;
+    background-color: rgb(95, 181, 204);
+    -unity-background-image-tint-color: rgba(255, 255, 255, 0.54);
+    background-image: url("project://database/Assets/Art/HomeBar.png?fileID=2800000&guid=7fce0534d3852744894622296d9078fd&type=3#HomeBar");
+}
+
+.home-icon {
+    background-image: url("project://database/Assets/Art/HomeIcon.png?fileID=2800000&guid=ae244250558ae9345a9b5f7567a47d37&type=3#HomeIcon");
+    -unity-background-scale-mode: scale-to-fit;
+    -unity-text-align: lower-center;
+    -unity-font-definition: url("project://database/Assets/Fonts/Plain%20Text/Lato-Black.ttf?fileID=12800000&guid=33c36b78ea7cce545a44d0ee258c95d8&type=3#Lato-Black");
+    color: rgba(255, 255, 255, 0);
+    text-shadow: 13px 13.3px 0 rgba(0, 0, 0, 0);
+    font-size: 60px;
+    width: 20%;
+    height: 40%;
+    transition-duration: 0.3s, 0.2s;
+    transition-timing-function: ease-in, ease-out;
+    transition-property: all, all;
+    background-color: rgba(255, 0, 0, 0);
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+    word-spacing: 0;
+    -unity-text-auto-size: none;
+    background-position-y: center;
+    background-position-x: center;
+    overflow: visible;
+}
+
+.home-icon:hover {
+    background-image: url("project://database/Assets/Art/HomeIcon.png?fileID=2800000&guid=ae244250558ae9345a9b5f7567a47d37&type=3#HomeIcon");
+    -unity-background-scale-mode: scale-to-fit;
+    -unity-text-align: lower-center;
+    -unity-font-definition: url("project://database/Assets/Fonts/Plain%20Text/Lato-Black.ttf?fileID=12800000&guid=33c36b78ea7cce545a44d0ee258c95d8&type=3#Lato-Black");
+    color: rgb(255, 255, 255);
+    text-shadow: 13px 13.3px 0 rgb(0, 0, 0);
+    font-size: 60px;
+    width: 40%;
+    height: 60%;
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+    background-color: rgb(103, 127, 188);
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 15px;
+    border-bottom-left-radius: 15px;
+    translate: 0 -10px;
+}
+
+.home-icon:active {
+    background-color: rgb(44, 69, 159);
+}
+
+.home-label {
+}

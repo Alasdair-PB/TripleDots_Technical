@@ -1,0 +1,9 @@
+:root {
+}
+
+.basic-label {
+    -unity-font-definition: url("project://database/Assets/Fonts/Title/Yorkie-SemiBold.ttf?fileID=12800000&guid=b634cb79de20c924e8891b8fdf15e9af&type=3#Yorkie-SemiBold");
+    text-shadow: 24.8px 13.8px 0 rgba(0, 0, 0, 0.56);
+    color: rgb(255, 255, 255);
+    -unity-text-align: upper-center;
+}

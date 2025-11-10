@@ -1,0 +1,69 @@
+#resource-container {
+}
+
+.settings-button {
+}
+
+.resource-bar {
+}
+
+.resource {
+    flex-direction: row-reverse;
+    align-self: stretch;
+    align-items: center;
+    flex-grow: 1;
+}
+
+.resource-main {
+    flex-grow: 1;
+    width: 90%;
+    height: 80%;
+    position: absolute;
+    left: 5%;
+    background-image: url("project://database/Assets/Art/Pill.png?fileID=2800000&guid=003686b4dda0f2f49ba794a2e9f28243&type=3#Pill");
+    background-size: 100% 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.content-blur {
+    filter: blur(1) tint(rgb(46, 46, 46));
+    transition-property: filter;
+}
+
+.resource-text {
+    font-size: 40px;
+    -unity-font-style: bold;
+    -unity-font-definition: url("project://database/Assets/Fonts/Plain%20Text/Lato-Black.ttf?fileID=12800000&guid=33c36b78ea7cce545a44d0ee258c95d8&type=3#Lato-Black");
+    color: rgb(0, 51, 208);
+}
+
+.resource-full-count {
+    top: -5%;
+    text-shadow: 24.8px 13.8px 0 rgba(0, 0, 0, 0.56);
+    color: rgb(255, 255, 255);
+    font-size: 30px;
+
+}
+
+.resource-counter {
+    -unity-text-align: middle-center;
+    height: 50%;
+    width: 60%;
+}
+
+.resource-icon {
+    position: absolute;
+    left: 0%;
+    width: 30%;
+    height: 70%;
+    background-size: contain;
+    align-items: center;
+    justify-content: center;
+}
+
+
+
+
+

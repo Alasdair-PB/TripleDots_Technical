@@ -1,0 +1,11 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/Style%20Sheets/HomeStyle.uss?fileID=7433441132597879392&amp;guid=b7398fd79cbd3ad42bec9a69fd43aa17&amp;type=3#HomeStyle"/>
+    <Style src="project://database/Assets/Style%20Sheets/SelectableButtons.uss?fileID=7433441132597879392&amp;guid=e8c6612d93cef6345a4c78565646f2cf&amp;type=3#SelectableButtons"/>
+    <ui:VisualElement name="Header" style="flex-grow: 0; flex-direction: row; height: 100%; -unity-background-image-tint-color: rgb(0, 0, 0); background-color: rgba(18, 138, 0, 0); justify-content: space-around; align-self: stretch; align-content: auto; display: flex; align-items: center;">
+        <ui:VisualElement name="ResourceBar" class="resource-bar" style="flex-grow: 1; flex-direction: row-reverse; background-color: rgba(13, 93, 13, 0); align-items: stretch; justify-content: space-between; height: 30%; max-height: 30%; min-height: auto; max-width: 90%; width: 90%;">
+            <ui:VisualElement name="settings" style="flex-grow: 0; width: 10%; height: 80%; align-items: stretch; align-self: center; flex-direction: row; justify-content: flex-start; align-content: auto;">
+                <ui:Button text="" name="settings-button" selectable="true" class="settingsButton settings-button select-button" style="background-image: url(&quot;project://database/Assets/Art/SettingsIcon.png?fileID=2800000&amp;guid=d3f5ddcf4ab64ee4586bcc24e0f5ec93&amp;type=3#SettingsIcon&quot;); background-color: rgba(255, 255, 255, 0); -unity-background-scale-mode: scale-to-fit; width: 100%; height: 100%; -unity-text-outline-color: rgba(0, 0, 0, 0); border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0;"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

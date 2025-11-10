@@ -1,0 +1,36 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/Style%20Sheets/HomeStyle.uss?fileID=7433441132597879392&amp;guid=b7398fd79cbd3ad42bec9a69fd43aa17&amp;type=3"/>
+    <Style src="project://database/Assets/Style%20Sheets/SelectableButtons.uss?fileID=7433441132597879392&amp;guid=e8c6612d93cef6345a4c78565646f2cf&amp;type=3"/>
+    <Style src="project://database/Assets/Style%20Sheets/MenuText.uss?fileID=7433441132597879392&amp;guid=91595e23d204edc4088dbb5eafdec237&amp;type=3"/>
+    <ui:VisualElement name="background" style="flex-grow: 1; height: 100%; width: 100%; align-content: auto; flex-direction: column; flex-wrap: nowrap; align-items: center; background-image: url(&quot;project://database/Assets/Art/Scales.png?fileID=2800000&amp;guid=499ec81abc33ed1409b28e0268ff9964&amp;type=3#Scales&quot;); transition-duration: 0.4s; transition-property: filter; background-color: rgb(55, 149, 149); align-self: center; justify-content: center; -unity-material: url(&quot;project://database/Assets/Shaders/CrossPattern.mat?fileID=2100000&amp;guid=52cc671aebf8788438b40e8fc1a1caa0&amp;type=2#CrossPattern&quot;);">
+        <ui:VisualElement name="container" style="flex-grow: 0; height: 80%; align-self: center; align-items: center; -unity-material: none; overflow: hidden;">
+            <ui:Label text="Label" name="complete-text" class="basic-label" style="flex-grow: 0; height: 30%; font-size: 400px;">
+                <Bindings>
+                    <UnityEngine.Localization.LocalizedString property="text" table="GUID:6a82d72fe3447264a971b06a7521d0e2" entry="Id(1478779655835648)"/>
+                </Bindings>
+            </ui:Label>
+            <ui:VisualElement name="star-icon" style="flex-grow: 0; height: 30%; background-image: url(&quot;project://database/Assets/Art/StarIcon.png?fileID=2800000&amp;guid=d1e0c5dc971453c449008554c3167df1&amp;type=3#StarIcon&quot;); -unity-background-scale-mode: scale-to-fit; width: 100%; -unity-material: url(&quot;project://database/Assets/Shaders/Star.mat?fileID=2100000&amp;guid=8f0040f572c1dba499867820153af1ae&amp;type=2#Star&quot;); overflow: hidden; background-position-x: center; background-position-y: center; -unity-slice-type: sliced; -unity-slice-scale: 1px;"/>
+            <ui:Label text="250" name="star-score" class="basic-label" style="font-size: 200px;"/>
+            <ui:VisualElement name="rewards-pannel" style="flex-grow: 0; flex-direction: row; height: 15%; justify-content: flex-start; align-self: center; width: 50%; align-items: center;">
+                <ui:VisualElement name="coin-reward" class="select-button" style="flex-grow: 1; height: 80%;">
+                    <ui:VisualElement style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Art/CoinIcon.png?fileID=2800000&amp;guid=b0c433ffc461e524f99fc6cea9058368&amp;type=3#CoinIcon&quot;); -unity-background-scale-mode: scale-to-fit;"/>
+                    <ui:Label text="100" class="basic-label" style="font-size: 150px;"/>
+                </ui:VisualElement>
+                <ui:VisualElement name="crown-reward" class="select-button" style="flex-grow: 1; height: 80%;">
+                    <ui:VisualElement style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Art/CrownIcon.png?fileID=2800000&amp;guid=6c0f68b1d5f9adc4dbd4adbb7b847c8e&amp;type=3#CrownIcon&quot;); -unity-background-scale-mode: scale-to-fit;"/>
+                    <ui:Label text="8" class="basic-label" style="font-size: 150px;"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="return-buttons" style="flex-grow: 1; width: 80%; flex-direction: row; align-self: center; align-items: center; justify-content: space-between;">
+                <ui:Button text="" name="return-home" class="basic-label select-button" style="width: 30%; height: 40%; font-size: 90px; -unity-text-align: middle-center; background-color: rgb(0, 0, 0); border-top-left-radius: 56px; border-top-right-radius: 56px; border-bottom-right-radius: 56px; border-bottom-left-radius: 56px; border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0;">
+                    <ui:VisualElement style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Art/ReturnHomeIcon.png?fileID=2800000&amp;guid=ef5b253a4dfbdb34c9f87314f68e86f9&amp;type=3#ReturnHomeIcon&quot;); -unity-background-scale-mode: scale-to-fit; background-size: 60% 80%;"/>
+                </ui:Button>
+                <ui:Button text="" name="gain-coins" class="basic-label select-button" style="width: 65%; height: 40%; background-color: rgb(0, 0, 0); border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0; border-top-left-radius: 56px; border-top-right-radius: 56px; border-bottom-right-radius: 56px; border-bottom-left-radius: 56px; overflow: visible;">
+                    <ui:Label text="+300" enable-rich-text="true" name="coin-gain" style="font-size: 150px; position: absolute; top: 29%; right: 19%;"/>
+                    <ui:VisualElement name="clip" style="flex-grow: 1; position: absolute; top: -55%; right: -20%; width: 40%; height: 100%; background-image: url(&quot;project://database/Assets/Art/ClipIcon.png?fileID=2800000&amp;guid=f6e270d2ad7911441b0f6c2f92a5ce68&amp;type=3#ClipIcon&quot;); -unity-background-scale-mode: scale-to-fit; background-size: 75% 85%; overflow: visible; visibility: visible;"/>
+                    <ui:VisualElement name="coin" style="flex-grow: 1; position: absolute; left: 17%; height: 100%; width: 20%; background-image: url(&quot;project://database/Assets/Art/CoinIcon.png?fileID=2800000&amp;guid=b0c433ffc461e524f99fc6cea9058368&amp;type=3#CoinIcon&quot;); -unity-background-scale-mode: scale-to-fit;"/>
+                </ui:Button>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

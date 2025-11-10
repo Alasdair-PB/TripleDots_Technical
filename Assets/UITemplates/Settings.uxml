@@ -1,0 +1,76 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/Style%20Sheets/SettingsStyle.uss?fileID=7433441132597879392&amp;guid=e6707aaf2d8b90748b59b8416d595c9f&amp;type=3#SettingsStyle"/>
+    <Style src="project://database/Assets/Style%20Sheets/SelectableButtons.uss?fileID=7433441132597879392&amp;guid=e8c6612d93cef6345a4c78565646f2cf&amp;type=3#SelectableButtons"/>
+    <ui:VisualElement name="settings-base" style="flex-grow: 1; align-items: center; width: 100%; justify-content: space-evenly; flex-direction: column;">
+        <ui:VisualElement name="options-pannel" style="flex-grow: 0; width: 90%; height: 80%; background-color: rgb(114, 164, 212); align-items: center; border-top-left-radius: 5%; border-top-right-radius: 5%; border-bottom-right-radius: 5%; border-bottom-left-radius: 5%; flex-direction: column-reverse;">
+            <ui:VisualElement name="options" style="flex-grow: 1; width: 100%; align-self: auto; align-items: center; top: 10%;">
+                <ui:VisualElement name="settings-bar" style="flex-grow: 0; flex-direction: row; height: 10%; width: 100%; align-self: auto; align-items: center;">
+                    <ui:VisualElement name="settings-icon" style="background-image: url(&quot;project://database/Assets/Art/SoundIcon.png?fileID=2800000&amp;guid=b7352a67dc2ff3a449854d88ae3f7b13&amp;type=3#SoundIcon&quot;); -unity-background-scale-mode: scale-to-fit; flex-grow: 1;"/>
+                    <ui:Toggle label="Hello" name="settings-toggle" class="sound-toggle" style="width: 80%; height: 100%; align-items: center; align-content: auto; align-self: auto; min-height: 100%; max-height: 100%;">
+                        <Bindings>
+                            <UnityEngine.Localization.LocalizedString property="label" table="GUID:6a82d72fe3447264a971b06a7521d0e2" entry="Id(3318153105408)"/>
+                        </Bindings>
+                    </ui:Toggle>
+                </ui:VisualElement>
+                <ui:VisualElement name="line-break" style="border-top-left-radius: 10%; border-top-right-radius: 10%; border-bottom-right-radius: 10%; border-bottom-left-radius: 10%; background-size: 100% 100%;"/>
+                <ui:VisualElement name="settings-bar" style="flex-grow: 0; flex-direction: row; height: 10%; width: 100%; align-self: auto; align-items: center;">
+                    <ui:VisualElement name="settings-icon" style="background-image: url(&quot;project://database/Assets/Art/MusicIcon.png?fileID=2800000&amp;guid=091e943e994a6ce40948eb522675357b&amp;type=3#MusicIcon&quot;); -unity-background-scale-mode: scale-to-fit; flex-grow: 1;"/>
+                    <ui:Toggle label="Hello" name="settings-toggle" style="width: 80%; height: 100%; align-items: center; align-content: auto; align-self: auto; min-height: 100%; max-height: 100%;">
+                        <Bindings>
+                            <UnityEngine.Localization.LocalizedString property="label" table="GUID:6a82d72fe3447264a971b06a7521d0e2" entry="Id(3353137795072)"/>
+                        </Bindings>
+                    </ui:Toggle>
+                </ui:VisualElement>
+                <ui:VisualElement name="line-break" style="border-top-left-radius: 10%; border-top-right-radius: 10%; border-bottom-right-radius: 10%; border-bottom-left-radius: 10%; background-size: 100% 100%;"/>
+                <ui:VisualElement name="settings-bar" style="flex-grow: 0; flex-direction: row; height: 10%; width: 100%; align-self: auto; align-items: center;">
+                    <ui:VisualElement name="settings-icon" style="background-image: url(&quot;project://database/Assets/Art/VibrationIcon.png?fileID=2800000&amp;guid=10c7bffdae688ec458b34a9a121ec65d&amp;type=3#VibrationIcon&quot;); -unity-background-scale-mode: scale-to-fit; flex-grow: 1;"/>
+                    <ui:Toggle label="Hello" name="settings-toggle" style="width: 80%; height: 100%; align-items: center; align-content: auto; align-self: auto; min-height: 100%; max-height: 100%;">
+                        <Bindings>
+                            <UnityEngine.Localization.LocalizedString property="label" table="GUID:6a82d72fe3447264a971b06a7521d0e2" entry="Id(3381931692032)"/>
+                        </Bindings>
+                    </ui:Toggle>
+                </ui:VisualElement>
+                <ui:VisualElement name="line-break" style="border-top-left-radius: 10%; border-top-right-radius: 10%; border-bottom-right-radius: 10%; border-bottom-left-radius: 10%; background-size: 100% 100%;"/>
+                <ui:VisualElement name="settings-bar" style="flex-grow: 0; flex-direction: row; height: 10%; width: 100%; align-self: auto; align-items: center;">
+                    <ui:VisualElement name="settings-icon" style="background-image: url(&quot;project://database/Assets/Art/NotificationIcon.png?fileID=2800000&amp;guid=cfe53fedd09747342845057e07d2dbb0&amp;type=3#NotificationIcon&quot;); -unity-background-scale-mode: scale-to-fit; flex-grow: 1;"/>
+                    <ui:Toggle label="Hello" name="settings-toggle" style="width: 80%; height: 100%; align-items: center; align-content: auto; align-self: auto; min-height: 100%; max-height: 100%;">
+                        <Bindings>
+                            <UnityEngine.Localization.LocalizedString property="label" table="GUID:6a82d72fe3447264a971b06a7521d0e2" entry="Id(3435346153472)"/>
+                        </Bindings>
+                    </ui:Toggle>
+                </ui:VisualElement>
+                <ui:VisualElement name="line-break" style="border-top-left-radius: 10%; border-top-right-radius: 10%; border-bottom-right-radius: 10%; border-bottom-left-radius: 10%; background-size: 100% 100%;"/>
+                <ui:VisualElement name="settings-bar" style="flex-grow: 0; flex-direction: row; height: 10%; width: 100%; align-self: auto; align-items: center;">
+                    <ui:Toggle label="Toggle" name="language-toggle" toggle-on-label-click="true" style="width: 100%; flex-direction: row-reverse; height: 100%; -unity-background-scale-mode: scale-to-fit;">
+                        <Bindings>
+                            <UnityEngine.Localization.LocalizedString property="label" table="GUID:6a82d72fe3447264a971b06a7521d0e2" entry="Id(3473275244544)"/>
+                        </Bindings>
+                    </ui:Toggle>
+                </ui:VisualElement>
+                <ui:VisualElement name="terms-options" style="flex-grow: 0; width: 100%; height: 15%; flex-direction: row; align-self: center; align-items: center; justify-content: space-around;">
+                    <ui:Button text="Button" name="tc" class="select-button help-button support-text" style="background-image: none;">
+                        <Bindings>
+                            <UnityEngine.Localization.LocalizedString property="text" table="GUID:6a82d72fe3447264a971b06a7521d0e2" entry="Id(1478783380377600)"/>
+                        </Bindings>
+                    </ui:Button>
+                    <ui:Label text="Label" name="Label" class="version-text">
+                        <Bindings>
+                            <UnityEngine.Localization.LocalizedString property="text" table="GUID:6a82d72fe3447264a971b06a7521d0e2" entry="Id(1478782705094656)"/>
+                        </Bindings>
+                    </ui:Label>
+                    <ui:Button text="Button" name="privacy" class="select-button help-button support-text">
+                        <Bindings>
+                            <UnityEngine.Localization.LocalizedString property="text" table="GUID:6a82d72fe3447264a971b06a7521d0e2" entry="Id(1478781983674368)"/>
+                        </Bindings>
+                    </ui:Button>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="curve-banner" style="flex-grow: 0; width: 100%; background-color: rgb(59, 65, 177); border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0; border-top-left-radius: 569px; border-top-right-radius: 569px; border-bottom-right-radius: 569px; border-bottom-left-radius: 569px; height: 62px; position: absolute; top: 0%;"/>
+        <ui:Button text="Button" class="support-text select-button" style="border-top-left-radius: 5%; border-top-right-radius: 5%; border-bottom-right-radius: 5%; border-bottom-left-radius: 5%; width: 60%; height: 12%; border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0; background-color: rgb(0, 0, 0);">
+            <Bindings>
+                <UnityEngine.Localization.LocalizedString property="text" table="GUID:6a82d72fe3447264a971b06a7521d0e2" entry="Id(3616292622336)"/>
+            </Bindings>
+        </ui:Button>
+    </ui:VisualElement>
+</ui:UXML>

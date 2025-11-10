@@ -1,0 +1,35 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/Style%20Sheets/HomeStyle.uss?fileID=7433441132597879392&amp;guid=b7398fd79cbd3ad42bec9a69fd43aa17&amp;type=3#HomeStyle"/>
+    <Style src="project://database/Assets/Style%20Sheets/HomeFooter.uss?fileID=7433441132597879392&amp;guid=ae7e874bcc3fac94790e8fac5346cef4&amp;type=3#HomeFooter"/>
+    <Style src="project://database/Assets/Style%20Sheets/MenuText.uss?fileID=7433441132597879392&amp;guid=91595e23d204edc4088dbb5eafdec237&amp;type=3#MenuText"/>
+    <ui:VisualElement name="footer" class="default-footer" style="transition-duration: 0.4s; transition-timing-function: ease-in;">
+        <ui:VisualElement name="curve" style="flex-grow: 1; bottom: 0%; position: absolute; height: 100%;"/>
+        <ui:VisualElement name="menu-bar" style="flex-grow: 1; flex-direction: row; justify-content: center; align-self: center; align-items: flex-end; overflow: visible;">
+            <ui:Button text="Button" name="locked" class="home-icon" style="background-image: url(&quot;project://database/Assets/Art/LockIcon.png?fileID=2800000&amp;guid=62f15e5d2c1df2f41bd62e5f764dc422&amp;type=3#LockIcon&quot;);">
+                <Bindings>
+                    <UnityEngine.Localization.LocalizedString property="text" table="GUID:6a82d72fe3447264a971b06a7521d0e2" entry="Id(1622123165929472)"/>
+                </Bindings>
+            </ui:Button>
+            <ui:Button text="Button" name="market" class="home-icon" style="background-image: url(&quot;project://database/Assets/Art/ShopIcon.png?fileID=2800000&amp;guid=eaa382a1ea602704583804d391cbf6a8&amp;type=3#ShopIcon&quot;);">
+                <Bindings>
+                    <UnityEngine.Localization.LocalizedString property="text" table="GUID:6a82d72fe3447264a971b06a7521d0e2" entry="Id(438583054336)"/>
+                </Bindings>
+            </ui:Button>
+            <ui:Button text="Button" name="home" class="home-icon">
+                <Bindings>
+                    <UnityEngine.Localization.LocalizedString property="text" table="GUID:6a82d72fe3447264a971b06a7521d0e2" entry="Id(350410395648)"/>
+                </Bindings>
+            </ui:Button>
+            <ui:Button text="Button" name="library" class="home-icon" style="background-image: url(&quot;project://database/Assets/Art/LibraryIcon.png?fileID=2800000&amp;guid=2ea5f8a90408e7a429d7b78237c2660a&amp;type=3#LibraryIcon&quot;);">
+                <Bindings>
+                    <UnityEngine.Localization.LocalizedString property="text" table="GUID:6a82d72fe3447264a971b06a7521d0e2" entry="Id(454957617152)"/>
+                </Bindings>
+            </ui:Button>
+            <ui:Button text="Button" name="locked" class="home-icon" style="background-image: url(&quot;project://database/Assets/Art/LockIcon.png?fileID=2800000&amp;guid=62f15e5d2c1df2f41bd62e5f764dc422&amp;type=3#LockIcon&quot;);">
+                <Bindings>
+                    <UnityEngine.Localization.LocalizedString property="text" table="GUID:6a82d72fe3447264a971b06a7521d0e2" entry="Id(1622123165929472)"/>
+                </Bindings>
+            </ui:Button>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
